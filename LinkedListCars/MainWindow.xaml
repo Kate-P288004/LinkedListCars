@@ -1,0 +1,72 @@
+﻿<Window x:Class="LinkedListCars.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="LinkedList Activity" Height="450" Width="800">
+    <Grid Margin="10" Background="#FFABE4E0">
+
+        <!-- ListBox -->
+        <ListBox x:Name="listBoxOutput"
+                 Width="230" Height="394"
+                 HorizontalAlignment="Left"
+                 VerticalAlignment="Top" Background="#FFC7ECDF"/>
+
+        <!-- Labels -->
+        <TextBlock Text="Car Name"
+                   Margin="340,26,362,0"
+                   VerticalAlignment="Top" FontFamily="Book Antiqua" FontSize="14" FontWeight="Bold"/>
+
+        <TextBlock Text="Node Position"
+                   Margin="505,26,170,0"
+                   VerticalAlignment="Top" Height="23" FontFamily="Book Antiqua" FontWeight="Bold" FontSize="14"/>
+
+        <TextBlock Text="Number of Nodes"
+                   Margin="628,229,32,0"
+                   VerticalAlignment="Top" Height="22" FontFamily="Book Antiqua" FontWeight="Bold" FontSize="14"/>
+
+        <!-- TextBoxes -->
+        <TextBox x:Name="textBoxCarName"
+                 Margin="318,60,358,0"
+                 VerticalAlignment="Top"/>
+
+        <TextBox x:Name="textBoxNodePosition"
+                 Margin="505,60,165,0"
+                 VerticalAlignment="Top"/>
+
+        <TextBox x:Name="textBoxNumOfNodes"
+                 Margin="650,256,54,0"
+                 VerticalAlignment="Top"
+                 IsReadOnly="True" Height="26"/>
+
+        <!-- Buttons -->
+
+        <Button Content="Add First"
+                Margin="310,97,350,277"
+                Width="120"
+                Click="buttonAddFirst_Click" Background="#FFF3BBBB" FontWeight="Bold" FontSize="14"/>
+
+        <Button Content="Add Last"
+                Margin="310,169,350,209"
+                Width="120"
+                Click="buttonAddLast_Click" FontWeight="Bold" FontSize="14" Background="#FFA5AFE2"/>
+
+        <Button Content="Add Before"
+                Margin="498,99,162,277"
+                Width="120"
+                Click="buttonAddBefore_Click" Background="#FFF3E797" FontWeight="Bold" FontSize="14"/>
+
+        <Button Content="Add After"
+                Margin="498,167,162,209"
+                Width="120"
+                Click="buttonAddAfter_Click" Background="#FFA5FFA6" FontWeight="Bold" FontSize="14"/>
+
+        <Button Content="Remove"
+                Margin="310,285,350,92"
+                Width="120"
+                Click="buttonRemove_Click" FontWeight="Bold" FontSize="14" Background="#FFF36A5C"/>
+
+        <Button Content="Clear"
+                Margin="490,285,170,92"
+                Width="120"
+                Click="buttonClear_Click" Background="#FFFAA3FF" FontWeight="Bold" FontSize="14"/>
+    </Grid>
+</Window>
